@@ -1,0 +1,5 @@
+{
+  "name": "Báo cáo trường học",
+  "description": "An internal dashboard for an EdTech company to monitor and support schools using their product ecosystem. It provides statistics on module adoption, school data synchronization status, and detailed activity tracking for troubleshooting.",
+  "requestFramePermissions": []
+}
